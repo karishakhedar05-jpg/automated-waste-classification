@@ -392,7 +392,7 @@ automated-waste-classification/
 
 ```bash
 
-git clone https://github.com/YOUR-USERNAME/automated-waste-classification.git
+git clone https://github.com/karishakhedar05-jpg/automated-waste-classification.git
 
 cd automated-waste-classification
 
@@ -400,7 +400,7 @@ cd automated-waste-classification
 
 
 
-Replace `YOUR-USERNAME` with your GitHub username after creating the repository.
+Clone the repository using the URL shown above.
 
 
 
